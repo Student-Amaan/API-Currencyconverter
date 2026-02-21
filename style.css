@@ -13,7 +13,7 @@ body{
 }
 
 .container{
-    background-color: orangered;
+    background-color: rgb(242, 154, 122);
     padding: 3rem;
     border-radius: 1rem;
     min-height: 45vh;
